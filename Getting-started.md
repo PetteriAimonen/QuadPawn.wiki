@@ -19,6 +19,13 @@ There are two "hidden" key combinations in the runtime:
 
 ## Compiling Pawn programs (Windows)
 
-1. Make a clone of the git repository, or download it as a zip file.
+1. Make a clone of the git repository, or download it as a zip file and extract it somewhere.
 2. Install the Pawn IDE: http://www.compuphase.com/pawn/pawn-4.0.4548.exe
-3. 
+3. Start the Pawn IDE (Quincy) from start menu.
+4. Go to Tools -> Options and set the following:
+  * **Include path:** empty
+  * **Compiler path:** ....\QuadPawn\Compiler\bin
+  * **Debug info:** Symbolic debugging (optional, makes for better crash messages)
+  * **Instruction set:** Suplemental (optional, generates smaller code than 'Core')
+  * **Overlay code generation:** On (optional, allows larger programs)
+5. Open some .pawn file from the Programs folder and try Build -> Compile.
