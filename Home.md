@@ -11,6 +11,7 @@ Some applications may not have a wiki page. Feel free to dig around in the [gith
 
 ## Library documentation for developers
 
+* [[Getting started]]
 * [[Supported Pawn features]]
 
 For documentation of the available runtime libraries, see [the include files](https://github.com/PetteriAimonen/QuadPawn/tree/master/Compiler/include).
