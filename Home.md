@@ -2,7 +2,9 @@ Welcome to the QuadPawn wiki!
 
 ## List of applications
 
+* [[Calibration]]
 * [[Frequency Response]]
+* [[Servo tester]]
 * [[Volt Meter]]
 
 Some applications may not have a wiki page. Feel free to dig around in the [github tree](https://github.com/PetteriAimonen/QuadPawn/tree/master/Programs) for undocumented programs.
