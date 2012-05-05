@@ -1,4 +1,4 @@
-[[[download.png]]](https://github.com/PetteriAimonen/QuadPawn/blob/master/Programs/freqresp.amx)
+[[[download.png]]](https://github.com/PetteriAimonen/QuadPawn/blob/master/Programs/freqresp.amx?raw=true)
 [[freqresp.png|float|align=right]]
 
 This is a port of [my older frequency response application](http://essentialscrap.com/dsoquad/freq.html) to Pawn. It features a few improvements:
