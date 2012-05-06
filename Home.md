@@ -1,4 +1,4 @@
-Welcome to the QuadPawn wiki!
+Welcome to the QuadPawn wiki! Log in to GitHub to edit the pages!
 
 ## List of applications
 
