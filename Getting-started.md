@@ -39,4 +39,4 @@ If you want to add some functionality to the PAWN_APP.HEX runtime, you'll have t
 [These instructions](https://svn.kapsi.fi/jpa/dsoquad/freq/README.txt) work also for PAWN_APP.
 
 ## Contributing your code to the mainline
-I prefer to receive contributions as Git pull-requests. You can find a tutorial [here](http://help.github.com/fork-a-repo/). For bug reports and other miscellaneous stuff, you can create an [issue report](https://github.com/PetteriAimonen/QuadPawn/issues).
+I prefer to receive contributions as Git pull requests. You can find a tutorial [here](http://help.github.com/fork-a-repo/). For bug reports and other miscellaneous stuff, you can create an [issue report](https://github.com/PetteriAimonen/QuadPawn/issues).
