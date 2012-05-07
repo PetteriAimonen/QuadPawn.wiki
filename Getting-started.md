@@ -5,6 +5,9 @@
 3. Reboot while holding down button 4. You should see the empty program selector screen.
 4. [Find some applications](https://github.com/PetteriAimonen/QuadPawn/wiki) and copy them to the USB disc. Press **Refresh** to see them and **Run** to start them.
 
+Or just watch the tutorial video:
+http://www.youtube.com/watch?v=WwzGsEINN3o
+
 ## Hidden key combinations
 There are two "hidden" key combinations in the runtime:
 1. Holding down button 4 for 3 seconds will abort the current program and show debug information.
