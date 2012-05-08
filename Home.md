@@ -16,4 +16,5 @@ Some applications may not have a wiki page. Feel free to dig around in the [gith
 
 For documentation of the available runtime libraries, see [the include files](https://github.com/PetteriAimonen/QuadPawn/tree/master/Compiler/include).
 
-
+## Support
+You can ask questions on the [Seeedstudio forums](http://www.seeedstudio.com/forum/viewtopic.php?f=22&t=3239) or on IRC channel ##dsoquad on Freenode.
