@@ -11,6 +11,4 @@ Voltage thresholds and beep volume are configurable.
 
 **To check logic level signal:** Connect probe to Channel A. Connect probe ground to your circuit. Touch the probe tip to some wire, the device will beep if the wire has voltage.
 
-**To check conductivity:** Connect one probe to Channel A. Connect another probe to Wave out. Touch both probes to the wire you want to measure, the device will beep if the wire is connected.
-
-The grounds do not need to be connected. If you don't connect the grounds, the measurement can be done even when your circuit is powered.
+**To check conductivity:** Connect one probe to Channel A. Connect another probe to Wave out. Touch both probes to the wire you want to measure, the device will beep if the wire is connected. The grounds do not need to be connected. If you don't connect the grounds, the measurement can be done even when your circuit is powered.
