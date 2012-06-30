@@ -2,6 +2,7 @@ Welcome to the QuadPawn wiki! Log in to GitHub to edit the pages!
 
 ## List of applications
 
+* [[Beeper]]
 * [[Calibration]]
 * [[Frequency Response]]
 * [[Servo tester]]
