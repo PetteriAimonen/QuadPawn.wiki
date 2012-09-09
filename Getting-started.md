@@ -10,6 +10,7 @@ http://www.youtube.com/watch?v=WwzGsEINN3o
 
 ## Hidden key combinations
 There are two "hidden" key combinations in the runtime:
+
 1. Holding down button 4 for 3 seconds will abort the current program and show debug information.
 2. Holding down buttons 3 and 4 together for 3 seconds will save a screenshot as 'SSHOTxxx.BMP'. It will beep when the screenshot is saved. Note that this is not recommended for regular usage, instead applications should have their own menu item for saving bitmaps if appropriate.
 
