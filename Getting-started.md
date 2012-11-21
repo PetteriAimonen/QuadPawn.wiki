@@ -1,9 +1,10 @@
 [[program_selector.png|float|align=right]]
 
 1. Download the newest PAWN_xxx.HEX from https://github.com/PetteriAimonen/QuadPawn/downloads
-2. Install it to the DSO Quad: go to the bootloader by holding down button 1 while turning on the power, and then copy the file to the USB disc.
-3. Reboot while holding down button 4. You should see the empty program selector screen.
-4. [Find some applications](https://github.com/PetteriAimonen/QuadPawn/wiki) (.amx files) and copy them to the USB disc. Press **Refresh** to see them and **Run** to start them.
+2. Download the newest ALT_xxx.HEX from https://github.com/PetteriAimonen/AlterBIOS/downloads
+3. Install them both to the DSO Quad: go to the bootloader by holding down button 1 while turning on the power, and then copy the files to the USB disc.
+4. Reboot while holding down button 4. You should see the empty program selector screen.
+5. [Find some applications](https://github.com/PetteriAimonen/QuadPawn/wiki) (.amx files) and copy them to the USB disc. Press **Refresh** to see them and **Run** to start them.
 
 Or just watch the tutorial video:
 http://www.youtube.com/watch?v=WwzGsEINN3o
