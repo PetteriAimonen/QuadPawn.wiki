@@ -5,6 +5,7 @@ Welcome to the QuadPawn wiki! Log in to GitHub to edit the pages!
 * [[Calibration]]
 * [[Frequency Response]]
 * [[Servo tester]]
+* [[Spectrogram]]
 * [[Volt Meter]]
 
 Some applications may not have a wiki page. Feel free to dig around in the [github tree](https://github.com/PetteriAimonen/QuadPawn/tree/master/Programs) for undocumented programs.
