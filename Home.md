@@ -6,6 +6,7 @@ Welcome to the QuadPawn wiki! Log in to GitHub to edit the pages!
 
 ## List of applications
 
+* [[Advanced Volt Meter]]
 * [[Beeper]]
 * [[Calibration]]
 * [[Frequency Response]]
