@@ -16,6 +16,13 @@ Welcome to the QuadPawn wiki! Log in to GitHub to edit the pages!
 
 Some applications may not have a wiki page. Feel free to dig around in the [github tree](https://github.com/PetteriAimonen/QuadPawn/tree/master/Programs) for undocumented programs.
 
+## Other apps
+
+Here are some links to applications not included in the main repo:
+
+* [USB analyzer](https://github.com/PetteriAimonen/dso-quad-usb-analyzer)
+* [Resistance meter](http://www.mbehrens.nl/wordpress/?p=1)
+
 ## Library documentation for developers
 
 * [[Supported Pawn features]]
