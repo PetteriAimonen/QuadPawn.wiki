@@ -27,7 +27,7 @@ To write your own programs, you'll want to take a look at [the official pawn doc
 ### Windows
 
 1. Make a clone of the git repository, or [download it as a zip file](https://github.com/PetteriAimonen/QuadPawn/zipball/master) and extract it somewhere.
-2. Install the Pawn IDE: http://www.compuphase.com/pawn/pawn-4.0.4548.exe
+2. Install the Pawn IDE: https://jpa.kapsi.fi/stuff/other/pawn-4.0.4548.exe
 3. Start the Pawn IDE (Quincy) from start menu.
 4. Go to Tools -> Options and set the following:
   * **Include path:** empty
